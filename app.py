@@ -102,14 +102,31 @@ def get_mimic():             # distilled CNN reproducing Colab features
     return load_mimic(MODELS_DIR)
 
 
+def _find_local(rel):
+    """Resolve a relative dataset path in BASE_DIR or sample_images/."""
+    for root in (BASE_DIR, os.path.join(BASE_DIR, "sample_images")):
+        p = os.path.join(root, rel)
+        if os.path.isfile(p):
+            return p
+    return os.path.join(BASE_DIR, rel)
+
+
 @st.cache_data
 def get_manifest():
     if os.path.isfile(MANIFEST_CSV):
-        return pd.read_csv(MANIFEST_CSV)
+        df = pd.read_csv(MANIFEST_CSV)
+        df["image_path"] = df.apply(
+            lambda r: r["image_path"] if os.path.isfile(r["image_path"])
+            else _find_local(os.path.join(r["split"], r["class"],
+                                          r["filename"])), axis=1)
+        return df
     records = []
     for split in ("train", "val", "test"):
         for cls in CLASSES:
+            # prefer real folders; fall back to sample_images/ (cloud deploy)
             folder = os.path.join(BASE_DIR, split, cls)
+            if not os.path.isdir(folder):
+                folder = os.path.join(BASE_DIR, "sample_images", split, cls)
             if not os.path.isdir(folder):
                 continue
             for name in sorted(os.listdir(folder)):
@@ -136,7 +153,7 @@ def get_metrics():
 def get_lookup(_legacy):
     """filename -> (split, q_index, label) for precomputed features."""
     m = _legacy["manifest"].copy()
-    m["local_path"] = m["rel"].apply(lambda r: os.path.join(BASE_DIR, r))
+    m["local_path"] = m["rel"].apply(_find_local)
     m["exists"] = m["local_path"].apply(os.path.isfile)
     return m
 
