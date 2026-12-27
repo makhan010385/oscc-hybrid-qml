@@ -1,0 +1,14 @@
+# dataset images (too large for the repo — app works without them)
+train/
+val/
+test/
+
+# local run artifacts / logs
+__pycache__/
+*.log
+train_log.txt
+distill_log.txt
+streamlit_log.txt
+histopathological_colab_backup.py
+.venv/
+venv/

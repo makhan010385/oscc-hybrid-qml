@@ -1,0 +1,11 @@
+image_path,filename,split,class,label,width,height,resolution,magnification,is_augmented,duplicate_quarantine
+/content/drive/MyDrive/Histopathological/train/Normal/Normal_100x_73.jpg,Normal_100x_73.jpg,train,Normal,0,2048,1536,2048x1536,100x,False,True
+/content/drive/MyDrive/Histopathological/train/Normal/Normal_400x_58.jpg,Normal_400x_58.jpg,train,Normal,0,1536,2048,1536x2048,400x,False,True
+/content/drive/MyDrive/Histopathological/train/OSCC/OSCC_400x_330.jpg,OSCC_400x_330.jpg,train,OSCC,1,1536,2048,1536x2048,400x,False,True
+/content/drive/MyDrive/Histopathological/train/OSCC/OSCC_400x_363.jpg,OSCC_400x_363.jpg,train,OSCC,1,2048,1536,2048x1536,400x,False,True
+/content/drive/MyDrive/Histopathological/train/OSCC/OSCC_100x_347.jpg,OSCC_100x_347.jpg,train,OSCC,1,2048,1536,2048x1536,100x,False,True
+/content/drive/MyDrive/Histopathological/val/Normal/Normal_400x_57.jpg,Normal_400x_57.jpg,val,Normal,0,1536,2048,1536x2048,400x,False,True
+/content/drive/MyDrive/Histopathological/val/OSCC/OSCC_100x_346.jpg,OSCC_100x_346.jpg,val,OSCC,1,2048,1536,2048x1536,100x,False,True
+/content/drive/MyDrive/Histopathological/test/Normal/Normal_100x_72.jpg,Normal_100x_72.jpg,test,Normal,0,2048,1536,2048x1536,100x,False,True
+/content/drive/MyDrive/Histopathological/test/OSCC/OSCC_400x_331.jpg,OSCC_400x_331.jpg,test,OSCC,1,1536,2048,1536x2048,400x,False,True
+/content/drive/MyDrive/Histopathological/test/OSCC/OSCC_400x_472.jpg,OSCC_400x_472.jpg,test,OSCC,1,2048,1536,2048x1536,400x,False,True

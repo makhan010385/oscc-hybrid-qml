@@ -1,0 +1,18 @@
+Audit Metric,Result
+Total images,5192
+Training images,4946
+Validation images,120
+Testing images,126
+Original images,1224
+Augmented images,3968
+Quarantined records (manifest only),10
+Exact cross-split duplicate pairs,5
+Cross-split duplicate label conflicts,4
+Augmented-to-original cross-class nearest matches,1710
+Pixel-identical suspicious augmented pairs,0
+Suspicious pairs with SSIM >= 0.80,2
+High-SSIM pairs with best patch SSIM below 0.20,2
+Patient-level identifiers available,No
+Dataset provenance documentation found,No
+Patient-independent evaluation verified,No
+Clinical validity established,No

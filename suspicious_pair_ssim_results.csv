@@ -1,0 +1,13 @@
+augmented_file,augmented_class,original_file,original_class,phash_distance,augmented_dimensions,original_dimensions,ssim_score
+aug_367_7488.jpg,OSCC,Normal_400x_183.jpg,Normal,0,"(224, 224)","(1536, 2048)",0.8956
+aug_365_6599.jpg,OSCC,Normal_400x_181.jpg,Normal,0,"(224, 224)","(1536, 2048)",0.9004
+aug_558_9589.jpg,OSCC,Normal_400x_59.jpg,Normal,6,"(224, 224)","(2048, 1536)",0.0615
+aug_201_1701.jpg,Normal,OSCC_400x_333.jpg,OSCC,8,"(224, 224)","(2048, 1536)",0.1541
+aug_221_9689.jpg,OSCC,Normal_400x_169.jpg,Normal,10,"(224, 224)","(2048, 1536)",0.1495
+aug_38_5429.jpg,OSCC,Normal_400x_27.jpg,Normal,10,"(224, 224)","(2048, 1536)",0.2167
+aug_249_6989.jpg,Normal,OSCC_400x_494.jpg,OSCC,10,"(224, 224)","(2048, 1536)",0.1158
+aug_125_3981.jpg,Normal,OSCC_400x_122.jpg,OSCC,10,"(224, 224)","(1536, 2048)",0.1313
+aug_134_2719.jpg,Normal,OSCC_100x_40.jpg,OSCC,10,"(224, 224)","(2048, 1536)",0.2177
+aug_299_8124.jpg,OSCC,Normal_400x_191.jpg,Normal,10,"(224, 224)","(2048, 1536)",0.1881
+aug_194_3414.jpg,Normal,OSCC_400x_432.jpg,OSCC,10,"(224, 224)","(2048, 1536)",0.0773
+aug_174_8296.jpg,OSCC,Normal_400x_181.jpg,Normal,10,"(224, 224)","(1536, 2048)",0.1201

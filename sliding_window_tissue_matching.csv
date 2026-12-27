@@ -1,0 +1,3 @@
+augmented_file,augmented_class,original_file,original_class,full_image_ssim,best_patch_ssim,best_patch_position
+aug_367_7488.jpg,OSCC,Normal_400x_183.jpg,Normal,0.8956,0.1904,"(1056, 800)"
+aug_365_6599.jpg,OSCC,Normal_400x_181.jpg,Normal,0.9004,0.1414,"(832, 384)"
